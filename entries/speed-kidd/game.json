@@ -1,0 +1,34 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "speed-kidd",
+    "title": "SPEED KIDD",
+    "developer": {
+        "name": "Studio 77",
+        "link": "https://studio77.dev"
+    },
+    "platform": "GBC",
+    "typetag": "game",
+    "date": "2025-12-25",
+    "description": "A racing game for the Game Boy Color, made with GB Studio. The World Tour is a story mode of about an hour in which you race against 7 rivals to become champion, on 12 tracks set around the world, some real and some fictional. There is also a Time Trial mode with a quick reset.\n\nControls: the D-Pad steers and moves through menus, A accelerates and confirms, B brakes and goes back, and Start pauses.",
+    "tags": [
+        "racing",
+        "arcade"
+    ],
+    "website": "https://studio77dev.itch.io/speedkidd",
+    "video": "https://www.youtube.com/watch?v=XVw7iCdic4k",
+    "files": [
+        {
+            "filename": "speed-kidd.gbc",
+            "playable": true,
+            "default": true
+        }
+    ],
+    "screenshots": [
+        "title.png",
+        "news.png",
+        "lobby.png",
+        "vegas.png",
+        "win.png"
+    ],
+    "ai_disclosure": false
+}
