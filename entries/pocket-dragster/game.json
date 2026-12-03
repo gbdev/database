@@ -1,0 +1,41 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "pocket-dragster",
+    "title": "Pocket Dragster",
+    "developer": {
+        "name": "Jaensche",
+        "link": "https://github.com/Jaensche"
+    },
+    "platform": "GB",
+    "typetag": "game",
+    "date": "2026-11-10",
+    "description": "A quarter-mile drag race for the original Game Boy, inspired by the LED handheld racing games of the early 1980s. You pick one of four car classes (Stock, Pro Mod, Funny and Top Fuel), start the engine, wait for the starting lights and launch on green. You then shift through four gears using the tachometer and the engine sound: shifting too early loses time, going past the red line blows the engine, and too much throttle in a low gear spins the tyres. Each run ends with the elapsed time, reaction time and trap speed, and the best time for each class is kept until the game is turned off.\n\nControls: A is the throttle. Up puts the clutch in and shifts up (hold it to keep the clutch in, release it to let the clutch out), and Down shifts down. Left, Right or Select change the car class on the selection screen, B goes back, and Start aborts the race. To launch, hold Up to engage first gear and release it when the light turns green; releasing it earlier is a foul start.",
+    "tags": [
+        "racing",
+        "arcade",
+        "simulation",
+        "sports",
+        "open-source"
+    ],
+    "repository": "https://github.com/Jaensche/PocketDragster",
+    "gameLicense": "GPL-3.0-only",
+    "files": [
+        {
+            "filename": "PocketDragster.gb",
+            "playable": true,
+            "default": true,
+            "version": "1.1",
+            "date": "2026-11-11"
+        }
+    ],
+    "screenshots": [
+        "title.png",
+        "new-best.png",
+        "blown.png"
+    ],
+    "ai_disclosure": {
+        "code": "generated",
+        "assets": "authored",
+        "toolchain": false
+    }
+}
