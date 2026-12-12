@@ -1,0 +1,49 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "sm8300",
+    "title": "SM8300: A Game Boy Color Demo",
+    "alias": [
+        "SM8300"
+    ],
+    "developer": [
+        {
+            "name": "Coffee 'Valen' Bat",
+            "link": "https://coffeevalenbat.itch.io/",
+            "role": "Code, music, 3D animation"
+        },
+        {
+            "name": "Lucien.d20",
+            "link": "https://luciend20.itch.io/",
+            "role": "Graphics, music"
+        },
+        {
+            "name": "Honexcess",
+            "link": "https://www.youtube.com/channel/UCUGIomt6j50kA3HtY_nEd-A",
+            "role": "Music"
+        }
+    ],
+    "platform": "GBC",
+    "typetag": "demo",
+    "date": "2025-05-18",
+    "description": "A tech demo for the Game Boy Color, made as a tribute to the console, showing a sequence of graphics, 3D animation and music effects. It was made in 10 days for Yogi's Game Boy Showdown 2025: Cutscene Edition jam, and is the first release under the WitchBiz name.\n\nIt was written in assembly with RGBDS, with music made in Furnace Tracker, graphics in Aseprite and 3D animation in Blender. The demo relies on timing tricks that some emulators get wrong: the authors tested it on Game Boy Color, Game Boy Advance, Analogue Pocket, ModRetro Chromatic and FPGBC hardware and on SameBoy, Emulicious, BGB and Mesen2, while mGBA plays the audio incorrectly and VisualBoyAdvance is not supported.",
+    "tags": [
+        "demoscene"
+    ],
+    "website": [
+        "https://coffeevalenbat.itch.io/sm8300",
+        "https://youtu.be/bZioBZdL8jw"
+    ],
+    "files": [
+        {
+            "filename": "sm8300.gbc",
+            "playable": true,
+            "default": true
+        }
+    ],
+    "screenshots": [
+        "sc1.png",
+        "sc2.png",
+        "sc3.png"
+    ],
+    "ai_disclosure": false
+}
